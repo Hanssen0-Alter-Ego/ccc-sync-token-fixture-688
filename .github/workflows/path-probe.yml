@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Stable-side message
-        run: echo baseline-stable
+        run: echo new-stable
 
       - name: Padding entry between the two edited lines
         run: echo unchanged
