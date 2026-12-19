@@ -1,6 +1,9 @@
 name: Novel workflow file sync token smoke
 
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [dev]
 
 concurrency: ccc-sync-token-smoke-workflow
 
