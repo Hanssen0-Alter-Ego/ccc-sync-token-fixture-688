@@ -12,4 +12,4 @@ jobs:
         run: echo unchanged
 
       - name: Next-side message
-        run: echo baseline-next
+        run: echo new-next
