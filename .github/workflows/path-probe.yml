@@ -1,0 +1,15 @@
+name: Workflow content merge probe
+on: workflow_dispatch
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stable-side message
+        run: echo baseline-stable
+
+      - name: Padding entry between the two edited lines
+        run: echo unchanged
+
+      - name: Next-side message
+        run: echo baseline-next
